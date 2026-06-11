@@ -1,0 +1,8 @@
+{
+  "table3_parameter_sweeps":"generated_tables\/table3_parameter_sweeps.tex",
+  "table3_parameter_sweeps_selected":"generated_tables\/table3_parameter_sweeps_selected.tex",
+  "table4_topology":"generated_tables\/table4_topology.tex",
+  "table5_attack":"generated_tables\/table5_attack.tex",
+  "table6_tradeoff":"generated_tables\/table6_tradeoff.tex",
+  "table7_tppr":"generated_tables\/table7_tppr.tex"
+}

@@ -1,0 +1,24 @@
+\begin{table}[t]
+\centering
+\small
+\caption{Representative synchronization-latency results for selected parameter values ($K=\{3,6,10\}$, $L=\{6,12,18\}$, $M=\{1,5,10\}$).}
+\label{tab:parameter_sweeps_selected}
+\begin{tabular}{llrrrrr}
+\toprule
+\textbf{Sweep} & \textbf{Value} & \textbf{Classic mean} & \textbf{Classic std.} & \textbf{AeroKey-TPM mean} & \textbf{AeroKey-TPM std.} & \textbf{Reduction} \\
+\midrule
+\multirow{3}{*}{$K$} & 3 & 271.96 & 80.57 & 115.24 & 44.95 & 57.63\% \\
+ & 6 & 883.60 & 333.71 & 866.32 & 509.78 & 1.96\% \\
+ & 10 & 2317.00 & 1036.65 & 1622.12 & 740.23 & 29.99\% \\
+\addlinespace[2pt]
+\multirow{3}{*}{$L$} & 6 & 147.80 & 51.31 & 47.84 & 25.20 & 67.63\% \\
+ & 12 & 955.88 & 300.38 & 438.48 & 186.40 & 54.13\% \\
+ & 18 & 5540.64 & 980.55 & 5145.28 & 1268.75 & 7.14\% \\
+\addlinespace[2pt]
+\multirow{3}{*}{$M$} & 1 & 6000.00 & 0.00 & 6000.00 & 0.00 & 0.00\% \\
+ & 5 & 6000.00 & 0.00 & 6000.00 & 0.00 & 0.00\% \\
+ & 10 & 1082.24 & 459.99 & 769.88 & 319.76 & 28.86\% \\
+\addlinespace[2pt]
+\bottomrule
+\end{tabular}
+\end{table}
